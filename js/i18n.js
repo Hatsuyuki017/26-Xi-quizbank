@@ -7,7 +7,7 @@
     'app.name': 'Quiz Ledger', 'app.tagline': '题目，逐一过手', 'ui.skip': '跳到正文',
     'nav.home': '题库', 'nav.quiz': '作答', 'nav.wrong': '错题集', 'nav.stats': '统计', 'nav.history': '记录',
     'nav.palette': '配色', 'nav.contribute': '接入题库',
-    'ui.settings': '备份与设置', 'ui.help': '帮助', 'ui.close': '关闭', 'ui.cancel': '取消', 'ui.confirm': '确定',
+    'ui.fonts': '字体', 'font.hint': '为每种文字传统各备一套字体，按语言分别记忆。', 'ui.settings': '备份与设置', 'ui.help': '帮助', 'ui.close': '关闭', 'ui.cancel': '取消', 'ui.confirm': '确定',
     'ui.copy': '复制', 'ui.copied': '已复制', 'ui.copyFail': '复制失败，请手动选择文本', 'ui.all': '全部', 'ui.back': '返回',
     'ui.loading': '正在加载题库…', 'ui.prev': '上一页', 'ui.next': '下一页', 'ui.page': '第 {a} / {b} 页',
     'meter.done': '已做', 'meter.acc': '正确率', 'meter.note': '{n} 道错题待复习',
@@ -62,14 +62,14 @@
     'help.k4': '上一题、下一题', 'help.how': '计分规则', 'help.h1': '判断、单选、多选题提交后立即判分；多选题须与标准答案完全一致。',
     'help.h2': '填空题先自动比对（忽略空格与 $，1/2 与 0.5 视为相同）；比对不上时显示参考答案，由你自己判定。',
     'help.h3': '一道题的错误率高于 30% 就进入错题集。', 'help.h4': '结束作答后才结算本轮正确率，中途离开页面不会丢失进度。',
-    'err.catalog': '题库目录没有加载成功', 'err.catalogHint': '请通过线上地址或本地服务器打开（在项目目录运行 python3 -m http.server），直接双击 index.html 时浏览器不允许读取题库文件。'
+    'err.catalog': '题库目录没有加载成功', 'err.catalogHint': '请确认 banks/bundle.js 存在（运行 python3 tools/bundle.py 生成），或通过本地服务器打开（在项目目录运行 python3 -m http.server）。'
   };
 
   var en = {
     'app.name': 'Quiz Ledger', 'app.tagline': 'questions, kept', 'ui.skip': 'Skip to content',
     'nav.home': 'Banks', 'nav.quiz': 'Practice', 'nav.wrong': 'Mistakes', 'nav.stats': 'Statistics', 'nav.history': 'History',
     'nav.palette': 'Palette', 'nav.contribute': 'Add a bank',
-    'ui.settings': 'Settings', 'ui.help': 'Help', 'ui.close': 'Close', 'ui.cancel': 'Cancel', 'ui.confirm': 'Confirm',
+    'ui.fonts': 'Fonts', 'font.hint': 'A face for each written tradition. Remembered per language, so each keeps its own.', 'ui.settings': 'Settings', 'ui.help': 'Help', 'ui.close': 'Close', 'ui.cancel': 'Cancel', 'ui.confirm': 'Confirm',
     'ui.copy': 'Copy', 'ui.copied': 'Copied', 'ui.copyFail': 'Copy failed; select the text by hand', 'ui.all': 'All', 'ui.back': 'Back',
     'ui.loading': 'Loading banks…', 'ui.prev': 'Previous', 'ui.next': 'Next', 'ui.page': 'Page {a} of {b}',
     'meter.done': 'Done', 'meter.acc': 'Accuracy', 'meter.note': '{n} mistakes to review',
