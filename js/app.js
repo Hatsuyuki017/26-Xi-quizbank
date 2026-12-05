@@ -233,7 +233,8 @@
   function importBackup(text) {
     var obj = null;
     try { obj = JSON.parse(text); } catch (e) { obj = null; }
-    if (!obj || obj.app !== 'quiz-ledger') { toast(t('set.badFile'), true); return; }
+    var legacy = obj && !obj.app && obj.stats && Array.isArray(obj.history);   // 旧版 习思想刷题.html 的备份
+    if (!obj || (obj.app !== 'quiz-ledger' && !legacy)) { toast(t('set.badFile'), true); return; }
     ask(t('set.importConfirm')).then(function (yes) {
       if (!yes) return;
       if (!QL.store.importAll(obj)) { toast(t('set.badFile'), true); return; }
