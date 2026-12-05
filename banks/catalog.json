@@ -1,0 +1,14 @@
+{
+  "schema": "quiz-ledger/catalog@1",
+  "default_semester": "sizheng",
+  "semesters": [
+    {
+      "id": "sizheng",
+      "label": { "zh": "思政复习", "en": "Ideology & Politics Review" },
+      "courses": [
+        { "id": "mao", "code": "毛概", "title": "毛泽东思想和中国特色社会主义理论体系概论", "bank": "sizheng/mao.json", "color": 2 },
+        { "id": "xi", "code": "习概", "title": "习近平新时代中国特色社会主义思想概论", "bank": "sizheng/xi.json", "color": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# id | Name | 中文名 | source | bg a b c d | texture | icon | 小传
+the-godfather | The Godfather | 教父 | Francis Ford Coppola, 1972 | #120E0A #E0913A #B8402B #D9C7A0 #8A6A4A | blinds | U ph:orange | 书房里只有一盏琥珀色的灯，百叶窗把光切成细条。橙子出现的地方，总有事要发生。
+blade-runner | Blade Runner | 银翼杀手 | Ridley Scott, 1982 | #0B1418 #3FD0D8 #F2599A #F2A93B #A9C4CC | rain | U lucide:origami | 2019 年的洛杉矶一直下雨，霓虹的青与品红映在积水里。屋顶上的最后几分钟，雨把一切都冲淡了。
+farewell-my-concubine | Farewell My Concubine | 霸王别姬 | Chen Kaige, 1993 | #F6E3DE #B8202F #D9708A #C9982B #26232B | none | U fe:folding-hand-fan | 戏台的大红，胭脂的粉，凤冠上的金。有人把戏唱了一辈子，下了台也没出戏。
+space-odyssey | 2001: A Space Odyssey | 2001 太空漫游 | Stanley Kubrick, 1968 | #EEEEEC #C8102E #1C1C1F #6F7780 #9AA3AB | none | P 9.3,22.5 10.6,8.5 13.4,8.5 14.7,22.5@k; C 12 4.2 1.5@a; d M8.8 4.2a3.4 3.4 0 0 0 6.4 0@k | 飞船内部是无菌的白，一块黑色的石板，一只红色的眼睛。从骨头到星孩。
+in-the-mood-for-love | In the Mood for Love | 花样年华 | Wong Kar-wai, 2000 | #1A0D10 #E0434F #3FAF8A #E9A84A #E6CFC0 | bars | U ph:lamp | 1962 年的香港，窄楼道里的暗红与墨绿，一盏昏黄的壁灯。两个人始终差一步。
+seven-samurai | Seven Samurai | 七武士 | Akira Kurosawa, 1954 | #E6E6E2 #2A2A2A #5E5E5E #8A8A86 #A63A2F | rain | U gi:samurai-helmet | 黑白胶片，泥泞和大雨。七个人守一座村子，赢的是农民。
+kill-bill | Kill Bill | 杀死比尔 | Quentin Tarantino, 2003 | #F7DA4A #1A1A1A #C8102E #7A6A10 #4A4A4A | none | L 4 20 18 6; L 18 6 21 3; L 6 15 9 18; L 5 19 3 21 | 明黄的连体服，黑色的条纹，雪地上溅开的红。一份名单，一个一个划掉。
+amelie | Amelie | 天使爱美丽 | Jean-Pierre Jeunet, 2001 | #F3E7C8 #B8242B #2F7A4A #C9982B #5E3A2A | none | U fe:custard | 蒙马特的红与绿，滤镜偏金黄。用勺子敲碎焦糖布丁的那一下，是她的小确幸。
+pulp-fiction | Pulp Fiction | 低俗小说 | Quentin Tarantino, 1994 | #F1E2C0 #C8372D #D9A21B #2A2A2A #7A5A3A | none | U ph:briefcase 2 5 20; L 12 1 12 3.5@b; L 6 2.5 7.5 4.5@b; L 18 2.5 16.5 4.5@b | 廉价小说封面的红和黄，快餐店的卡座。一杯五美元的奶昔，几段打乱顺序的故事。
+lawrence-of-arabia | Lawrence of Arabia | 阿拉伯的劳伦斯 | David Lean, 1962 | #F6E6C4 #C97A1F #3F86C4 #A8562B #7A6A4A | none | U gi:camel 1 4 20; C 19.5 4.5 2.5@b | 七十毫米胶片上的沙漠：金色的沙丘，蓝得发白的天，地平线上一个小黑点慢慢走近。
+the-shining | The Shining | 闪灵 | Stanley Kubrick, 1980 | #F0E0CC #C2461F #7A2A1F #3F6A8C #5E4A2F | tiles | U temaki:maze | 饭店地毯的橙、红与棕，长长的走廊，窗外是雪。迷宫在屋外，也在屋里。
+apocalypse-now | Apocalypse Now | 现代启示录 | Francis Ford Coppola, 1979 | #17130A #F2913A #E0C24F #6FA06A #D9CDB0 | blinds | C 12 13 9@a; U fa:helicopter 4.5 6.5 13@g; L 1 22.5 23 22.5 | 丛林在橙色的火光里烧，直升机的影子掠过落日。沿河而上，走进黑暗的中心。
+raise-the-red-lantern | Raise the Red Lantern | 大红灯笼高高挂 | Zhang Yimou, 1991 | #E4E2DD #C01F26 #4A4E55 #8A8478 #2A2A2E | tiles | U fe:red-paper-lantern | 灰砖灰瓦的大院，四四方方。哪院点灯，哪院才有颜色。
+hero | Hero | 英雄 | Zhang Yimou, 2002 | #EFEDE8 #C2242B #2F5FA8 #3F8C5A #2A2A2A | none | U gi:arrow-cluster | 同一个故事讲了几遍，每一遍一种颜色：红、蓝、白、绿。最后是秦的黑。
+crouching-tiger | Crouching Tiger, Hidden Dragon | 卧虎藏龙 | Ang Lee, 2000 | #DDE8D6 #2F6A4A #5E8C5A #8A7A4A #4A5A5E | bars | U gi:bamboo | 竹海的绿，雾气的灰，人在竹梢上过招。把手握紧，里面什么都没有。
+la-la-land | La La Land | 爱乐之城 | Damien Chazelle, 2016 | #1A1640 #F5D547 #B58AF0 #5FA8F0 #F29CB2 | stars | L 12 22 12 9; d M12 9c0-3 2-4 4-4; c 17.5 6.5 2.2; L 9 22 15 22 | 洛杉矶入夜前的紫蓝，一条明黄的裙子，山顶的路灯下跳一支舞。
+mad-max-fury-road | Mad Max: Fury Road | 疯狂的麦克斯：狂暴之路 | George Miller, 2015 | #F5D9B0 #C8551B #1F7F8C #7A3A1F #3A3A3A | hatch | U tabler:steering-wheel | 橙色的沙尘和青色的天，饱和度拉到头。引擎、汽油和一条回头路。
+the-matrix | The Matrix | 黑客帝国 | The Wachowskis, 1999 | #060D08 #4FE06A #9FF0A8 #2FA84A #C9E6CC | bars | L 5 3 5 12; L 9 7 9 21; L 13 2 13 9; L 13 13 13 18; L 17 5 17 16; L 21 10 21 20; C 5 15 1; C 17 19 1 | 黑屏上往下淌的绿色字符。醒过来的人发现，连颜色也是程序给的。
+parasite | Parasite | 寄生虫 | Bong Joon-ho, 2019 | #E6E7E2 #3F7A4A #C98A6A #5E6266 #2A2D30 | none | U fe:peach | 清水混凝土的灰，草坪的绿，一颗水蜜桃。上去要爬很多级台阶，下来只需一场雨。
+schindlers-list | Schindler's List | 辛德勒的名单 | Steven Spielberg, 1993 | #E9E9E7 #B8242B #3A3A3A #6E6E6E #9A9A98 | none | R 9.5 10 5 11.5 1@k; D M12 1.5c2.3 2.5 2.3 4.800 0 6.700-2.300-1.900-2.300-4.200 0-6.700z@a; L 6 21.5 18 21.5@k | 整部片子是黑白的，只有一件小小的红外套，和开头结尾的烛火。

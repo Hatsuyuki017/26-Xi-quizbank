@@ -1,0 +1,716 @@
+[
+ {
+  "id": "warm",
+  "name": "Warm",
+  "bg": "#f5f0eb",
+  "ink": "#2C2C2C",
+  "cats": [
+   "#8b1a1a",
+   "#1a5c8b",
+   "#1565c0",
+   "#c41230",
+   "#e65100"
+  ],
+  "title": "The first palette of the ledger"
+ },
+ {
+  "id": "ouc-default",
+  "name": "OUC Default",
+  "bg": "#EFF6FF",
+  "ink": "#1E293B",
+  "cats": [
+   "#1E3A8A",
+   "#2563EB",
+   "#4D85CA",
+   "#818B95",
+   "#1E293B"
+  ],
+  "title": "Ocean University of China, school colours"
+ },
+ {
+  "id": "brunneophobia",
+  "name": "Brunneophobia",
+  "bg": "#EED3B4",
+  "ink": "#2A170E",
+  "cats": [
+   "#564335",
+   "#B4240F",
+   "#9C6C3A",
+   "#694626",
+   "#2A170E"
+  ],
+  "title": "A study in browns"
+ },
+ {
+  "id": "van-dyke",
+  "name": "Van Dyke",
+  "bg": "#ECC2BC",
+  "ink": "#3D2B27",
+  "cats": [
+   "#443C5E",
+   "#9B5C6C",
+   "#6F687E",
+   "#584D57",
+   "#3D2B27"
+  ],
+  "title": "Van Dyke brown, a painter's pigment"
+ },
+ {
+  "id": "back-in-black",
+  "name": "Back in Black",
+  "bg": "#F0D9E4",
+  "ink": "#161315",
+  "cats": [
+   "#4A3F4B",
+   "#806C79",
+   "#8D757E",
+   "#57494F",
+   "#161315"
+  ],
+  "title": "Near-black on mauve"
+ },
+ {
+  "id": "belle-of-the-ball",
+  "name": "Belle of the Ball",
+  "bg": "#E2CBC0",
+  "ink": "#2B3E04",
+  "cats": [
+   "#76762C",
+   "#CE4333",
+   "#99634D",
+   "#867063",
+   "#354D04"
+  ],
+  "title": "A ballroom in olive and vermilion"
+ },
+ {
+  "id": "pine-tree",
+  "name": "Pine Tree",
+  "bg": "#EEC86F",
+  "ink": "#2B2F22",
+  "cats": [
+   "#A7581A",
+   "#8F616C",
+   "#836213",
+   "#5B4B1A",
+   "#2B2F22"
+  ],
+  "title": "A conifer wood in autumn"
+ },
+ {
+  "id": "provence-blue",
+  "name": "Provence Blue",
+  "bg": "#AABCAF",
+  "ink": "#232B3D",
+  "cats": [
+   "#525C79",
+   "#3C4553",
+   "#515C5B",
+   "#7E8C85",
+   "#2D384F"
+  ],
+  "title": "Lavender fields, Provence"
+ },
+ {
+  "id": "fresco-blue",
+  "name": "Fresco Blue",
+  "bg": "#A6E0F4",
+  "ink": "#021F2E",
+  "cats": [
+   "#044B66",
+   "#09799E",
+   "#347B96",
+   "#1E5267",
+   "#021F2E"
+  ],
+  "title": "Fresco painting on wet plaster"
+ },
+ {
+  "id": "monet",
+  "name": "Monet",
+  "bg": "#F7F4D5",
+  "ink": "#0A3323",
+  "cats": [
+   "#105666",
+   "#768A4F",
+   "#AB7A71",
+   "#635A4E",
+   "#0A3323"
+  ],
+  "title": "Claude Monet, Water Lilies, Giverny"
+ },
+ {
+  "id": "narcissus",
+  "name": "Narcissus",
+  "bg": "#DDD5C8",
+  "ink": "#593119",
+  "cats": [
+   "#AB6117",
+   "#916D34",
+   "#866D69",
+   "#725245",
+   "#6E3C1F"
+  ],
+  "title": "A daffodil and its reflection"
+ },
+ {
+  "id": "roman-empire",
+  "name": "Roman Empire",
+  "bg": "#ECE8E1",
+  "ink": "#581C5A",
+  "cats": [
+   "#781428",
+   "#B41E1E",
+   "#4A6E41",
+   "#9B8028",
+   "#581C5A"
+  ],
+  "title": "Ancient Rome"
+ },
+ {
+  "id": "greece",
+  "name": "Greece",
+  "bg": "#F5F0E4",
+  "ink": "#5A2A5C",
+  "cats": [
+   "#3069AF",
+   "#BC5226",
+   "#628030",
+   "#9B8028",
+   "#5A2A5C"
+  ],
+  "title": "Ancient Greece and the Aegean"
+ },
+ {
+  "id": "kanagawa",
+  "name": "Kanagawa",
+  "bg": "#EDE9DE",
+  "ink": "#1D1923",
+  "cats": [
+   "#0D264C",
+   "#1A4E84",
+   "#6E8799",
+   "#7A858D",
+   "#1D1923"
+  ],
+  "title": "Katsushika Hokusai, The Great Wave off Kanagawa, c. 1831"
+ },
+ {
+  "id": "starry-night",
+  "name": "Starry Night",
+  "bg": "#F0D044",
+  "ink": "#142248",
+  "cats": [
+   "#16321E",
+   "#3060A5",
+   "#4C7192",
+   "#906626",
+   "#142248"
+  ],
+  "title": "Vincent van Gogh, The Starry Night, 1889"
+ },
+ {
+  "id": "a-thousand-li",
+  "name": "A Thousand Li",
+  "bg": "#DACBAA",
+  "ink": "#1A3952",
+  "cats": [
+   "#30694C",
+   "#4D7859",
+   "#486C80",
+   "#945F24",
+   "#234E70"
+  ],
+  "title": "Wang Ximeng, A Thousand Li of Rivers and Mountains, 1113"
+ },
+ {
+  "id": "and-quiet-flows-the-don",
+  "name": "And Quiet Flows the Don",
+  "bg": "#8E7846",
+  "ink": "#040404",
+  "cats": [
+   "#263342",
+   "#482715",
+   "#241B11",
+   "#2F2E2D",
+   "#581A18"
+  ],
+  "title": "Mikhail Sholokhov, 1928 to 1940"
+ },
+ {
+  "id": "cyberpunk-edgerunners",
+  "name": "Cyberpunk Edgerunners",
+  "bg": "#E1FF08",
+  "ink": "#0E081C",
+  "cats": [
+   "#0F2062",
+   "#CD1423",
+   "#EE1278",
+   "#069D42",
+   "#0E081C"
+  ],
+  "title": "Anime series, 2022"
+ },
+ {
+  "id": "grand-budapest-hotel",
+  "name": "Grand Budapest Hotel",
+  "bg": "#F7EBD7",
+  "ink": "#812F3A",
+  "cats": [
+   "#805894",
+   "#9E7A36",
+   "#AD6C73",
+   "#7A828E",
+   "#8F3441"
+  ],
+  "title": "Wes Anderson, 2014"
+ },
+ {
+  "id": "renaissance-florence",
+  "name": "Renaissance Florence",
+  "bg": "#EEE4D0",
+  "ink": "#553622",
+  "cats": [
+   "#2E4676",
+   "#36503C",
+   "#AC5432",
+   "#9A782A",
+   "#553622"
+  ],
+  "title": "Florence in the fifteenth century"
+ },
+ {
+  "id": "soviet-avant-garde",
+  "name": "Soviet Avant-Garde",
+  "bg": "#E1D6CD",
+  "ink": "#181412",
+  "cats": [
+   "#C41C1C",
+   "#32508A",
+   "#76726C",
+   "#926E17",
+   "#181412"
+  ],
+  "title": "Constructivist posters of the 1920s"
+ },
+ {
+  "id": "constantinople",
+  "name": "Constantinople",
+  "bg": "#ECE1CF",
+  "ink": "#1E3248",
+  "cats": [
+   "#662041",
+   "#324C3A",
+   "#AA7032",
+   "#9E7A22",
+   "#1E3248"
+  ],
+  "title": "Byzantine Constantinople"
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "bg": "#E8DECD",
+  "ink": "#28437C",
+  "cats": [
+   "#B42028",
+   "#8F6C94",
+   "#7A7E84",
+   "#807834",
+   "#2C4A8A"
+  ],
+  "title": "The French tricolour, faded"
+ },
+ {
+  "id": "kyoto",
+  "name": "Kyoto",
+  "bg": "#EAE2D4",
+  "ink": "#222842",
+  "cats": [
+   "#505E44",
+   "#6E5440",
+   "#747E78",
+   "#867975",
+   "#222842"
+  ],
+  "title": "Moss gardens and townhouses of Kyoto"
+ },
+ {
+  "id": "siamese-dream",
+  "name": "Siamese Dream",
+  "bg": "#EEE2D0",
+  "ink": "#2A4430",
+  "cats": [
+   "#BC6928",
+   "#7A756E",
+   "#90732F",
+   "#55605B",
+   "#2A4430"
+  ],
+  "title": "The Smashing Pumpkins, 1993"
+ },
+ {
+  "id": "mellon-collie",
+  "name": "Mellon Collie (1995)",
+  "bg": "#0F2A3A",
+  "ink": "#F2E7CC",
+  "cats": [
+   "#F0C25B",
+   "#E88668",
+   "#69C3C1",
+   "#E5A9B8",
+   "#B8C9DA"
+  ],
+  "title": "Mellon Collie and the Infinite Sadness, original 1995 cover"
+ },
+ {
+  "id": "mellon-collie-deluxe",
+  "name": "Mellon Collie (Deluxe)",
+  "bg": "#1A1A3C",
+  "ink": "#F1E9DA",
+  "cats": [
+   "#DDB45C",
+   "#E982A7",
+   "#55B8BC",
+   "#B7A2E0",
+   "#E3A26E"
+  ],
+  "title": "Mellon Collie and the Infinite Sadness, 2012 Deluxe Edition cover"
+ },
+ {
+  "id": "ok-computer",
+  "name": "OK Computer",
+  "bg": "#DCEEF5",
+  "ink": "#24292C",
+  "cats": [
+   "#3F5E8C",
+   "#5F7CA3",
+   "#4A5A6D",
+   "#75828C",
+   "#303333"
+  ],
+  "title": "Radiohead, 1997"
+ },
+ {
+  "id": "guns-n-roses",
+  "name": "Guns N' Roses",
+  "bg": "#121110",
+  "ink": "#F1E7CF",
+  "cats": [
+   "#F5B921",
+   "#EC3A4C",
+   "#4DAA57",
+   "#E8792B",
+   "#A9B0B3"
+  ],
+  "title": "Appetite for Destruction, 1987"
+ },
+ {
+  "id": "zima-blue",
+  "name": "Zima Blue",
+  "bg": "#16B8F3",
+  "ink": "#0B0B0C",
+  "cats": [
+   "#D8262C",
+   "#16B8F3",
+   "#0B0B0C",
+   "#868C92",
+   "#4A5056"
+  ],
+  "title": "Love, Death and Robots, 2019, after Alastair Reynolds"
+ },
+ {
+  "id": "sgt-pepper",
+  "name": "Sgt. Pepper's",
+  "bg": "#F4EBD0",
+  "ink": "#23203A",
+  "cats": [
+   "#C7257E",
+   "#1F7FBF",
+   "#DB4A21",
+   "#6E8B0B",
+   "#A8780A"
+  ],
+  "title": "The Beatles, Sgt. Pepper's Lonely Hearts Club Band (1967)"
+ },
+ {
+  "id": "velvet-underground",
+  "name": "Velvet Underground & Nico",
+  "bg": "#F2CF3B",
+  "ink": "#141414",
+  "cats": [
+   "#141414",
+   "#D4587A",
+   "#8A6D1E",
+   "#6F6F6F",
+   "#3A3A3A"
+  ],
+  "title": "The Velvet Underground & Nico (1967)"
+ },
+ {
+  "id": "electric-ladyland",
+  "name": "Electric Ladyland",
+  "bg": "#1E0D0A",
+  "ink": "#F6EAD6",
+  "cats": [
+   "#F7B32B",
+   "#F2603A",
+   "#FFD98A",
+   "#F08A7B",
+   "#C9A27E"
+  ],
+  "title": "The Jimi Hendrix Experience, Electric Ladyland (1968)"
+ },
+ {
+  "id": "abbey-road",
+  "name": "Abbey Road",
+  "bg": "#E9E4D6",
+  "ink": "#1F2428",
+  "cats": [
+   "#2F5F8F",
+   "#4E7B3A",
+   "#6F7275",
+   "#9B6A3C",
+   "#1F2428"
+  ],
+  "title": "The Beatles, Abbey Road (1969)"
+ },
+ {
+  "id": "crimson-king",
+  "name": "Crimson King",
+  "bg": "#F0D5D0",
+  "ink": "#2B1020",
+  "cats": [
+   "#B5142D",
+   "#2E55A8",
+   "#C2457A",
+   "#7A4A8A",
+   "#2B1020"
+  ],
+  "title": "King Crimson, In the Court of the Crimson King (1969)"
+ },
+ {
+  "id": "master-of-reality",
+  "name": "Master of Reality",
+  "bg": "#0F0D13",
+  "ink": "#E4E0EA",
+  "cats": [
+   "#B089EE",
+   "#CDBBF4",
+   "#8E8A99",
+   "#9A80DC",
+   "#D6D2DE"
+  ],
+  "title": "Black Sabbath, Master of Reality (1971)"
+ },
+ {
+  "id": "ziggy-stardust",
+  "name": "Ziggy Stardust",
+  "bg": "#1D1826",
+  "ink": "#F0E6D2",
+  "cats": [
+   "#F3C24F",
+   "#3DBAC2",
+   "#D8734A",
+   "#A68BD6",
+   "#E3A7B4"
+  ],
+  "title": "David Bowie, The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972)"
+ },
+ {
+  "id": "close-to-the-edge",
+  "name": "Close to the Edge",
+  "bg": "#D5E6C5",
+  "ink": "#10301E",
+  "cats": [
+   "#1E6E3A",
+   "#5A8A2C",
+   "#2F7F86",
+   "#8A7A3A",
+   "#10301E"
+  ],
+  "title": "Yes, Close to the Edge (1972)"
+ },
+ {
+  "id": "dark-side-of-the-moon",
+  "name": "The Dark Side of the Moon",
+  "bg": "#0D0D10",
+  "ink": "#F2F2F0",
+  "cats": [
+   "#4DA6F5",
+   "#F0473E",
+   "#F2C230",
+   "#4CB86B",
+   "#A774E0"
+  ],
+  "title": "Pink Floyd, The Dark Side of the Moon (1973)"
+ },
+ {
+  "id": "houses-of-the-holy",
+  "name": "Houses of the Holy",
+  "bg": "#F4D7BC",
+  "ink": "#33202B",
+  "cats": [
+   "#B8480F",
+   "#B2386B",
+   "#4C7480",
+   "#A8780A",
+   "#33202B"
+  ],
+  "title": "Led Zeppelin, Houses of the Holy (1973)"
+ },
+ {
+  "id": "aladdin-sane",
+  "name": "Aladdin Sane",
+  "bg": "#F3E9E4",
+  "ink": "#1D1A24",
+  "cats": [
+   "#D12B3A",
+   "#2757A6",
+   "#D45F24",
+   "#B8607C",
+   "#7C838E"
+  ],
+  "title": "David Bowie, Aladdin Sane (1973)"
+ },
+ {
+  "id": "animals",
+  "name": "Animals",
+  "bg": "#E6D6C2",
+  "ink": "#2A201B",
+  "cats": [
+   "#8F3B28",
+   "#C7661F",
+   "#556877",
+   "#B8677E",
+   "#4A3B31"
+  ],
+  "title": "Pink Floyd, Animals (1977)"
+ },
+ {
+  "id": "never-mind-the-bollocks",
+  "name": "Never Mind the Bollocks",
+  "bg": "#FBE232",
+  "ink": "#111111",
+  "cats": [
+   "#D1006E",
+   "#111111",
+   "#8A7600",
+   "#8E0F4E",
+   "#5B5B5B"
+  ],
+  "title": "Sex Pistols, Never Mind the Bollocks, Here's the Sex Pistols (1977)"
+ },
+ {
+  "id": "unknown-pleasures",
+  "name": "Unknown Pleasures",
+  "bg": "#0A0A0A",
+  "ink": "#EDEDED",
+  "cats": [
+   "#FFFFFF",
+   "#BDBDBD",
+   "#8F8F8F",
+   "#D9D9D9",
+   "#A6A6A6"
+  ],
+  "title": "Joy Division, Unknown Pleasures (1979)"
+ },
+ {
+  "id": "london-calling",
+  "name": "London Calling",
+  "bg": "#E4E3DF",
+  "ink": "#151515",
+  "cats": [
+   "#D2196F",
+   "#1F8A45",
+   "#5E5E5E",
+   "#7D7D7D",
+   "#151515"
+  ],
+  "title": "The Clash, London Calling (1979)"
+ },
+ {
+  "id": "ride-the-lightning",
+  "name": "Ride the Lightning",
+  "bg": "#0A1A3F",
+  "ink": "#E8F0FF",
+  "cats": [
+   "#5CB8FF",
+   "#B9A7FF",
+   "#63D6E0",
+   "#F2E58C",
+   "#9DB2CC"
+  ],
+  "title": "Metallica, Ride the Lightning (1984)"
+ },
+ {
+  "id": "the-queen-is-dead",
+  "name": "The Queen Is Dead",
+  "bg": "#18261F",
+  "ink": "#EFE8DC",
+  "cats": [
+   "#F28DB2",
+   "#9CC5A1",
+   "#D9C58A",
+   "#7FB7C9",
+   "#C9B8D6"
+  ],
+  "title": "The Smiths, The Queen Is Dead (1986)"
+ },
+ {
+  "id": "nevermind",
+  "name": "Nevermind",
+  "bg": "#BFE2EE",
+  "ink": "#0B2A42",
+  "cats": [
+   "#0F6CA6",
+   "#4F7D4E",
+   "#B56E4C",
+   "#2E8C9A",
+   "#0B2A42"
+  ],
+  "title": "Nirvana, Nevermind (1991)"
+ },
+ {
+  "id": "loveless",
+  "name": "Loveless",
+  "bg": "#2B0E22",
+  "ink": "#F7E4EC",
+  "cats": [
+   "#FF6FA8",
+   "#D9A2F2",
+   "#FF9B8A",
+   "#F2C6DA",
+   "#B98AD8"
+  ],
+  "title": "My Bloody Valentine, Loveless (1991)"
+ },
+ {
+  "id": "kid-a",
+  "name": "Kid A",
+  "bg": "#10171F",
+  "ink": "#E6EEF3",
+  "cats": [
+   "#86C5E8",
+   "#E8553D",
+   "#C3D6E2",
+   "#6F8FA8",
+   "#F2A65A"
+  ],
+  "title": "Radiohead, Kid A (2000)"
+ },
+ {
+  "id": "lamplight",
+  "name": "Lamplight",
+  "bg": "#1E1C22",
+  "ink": "#ECE5D6",
+  "cats": [
+   "#E0A458",
+   "#7FB4C9",
+   "#C58AA6",
+   "#9FB07A",
+   "#D9CDB4"
+  ],
+  "title": "A desk lamp at night"
+ }
+]

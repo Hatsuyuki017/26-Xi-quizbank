@@ -1,0 +1,11 @@
+# id | Name | 中文名 | source | bg a b c d | texture | icon | 小传
+red-fuji | Fine Wind, Clear Morning | 凯风快晴 | Katsushika Hokusai, c. 1831 | #E6EEF2 #B8432B #2F5F9A #3F7A5A #8A5A3A | none | U fe:mount-fuji | 夏末的清晨，南风吹过，富士山被朝阳染成赭红。天是蓝的，云像鱼鳞。
+ohashi-rain | Sudden Shower over Shin-Ohashi Bridge | 大桥骤雨 | Utagawa Hiroshige, 1857 | #DCE2E0 #2F3F4F #5E7A86 #8A6A3A #3F5F6A | rain | U lucide:umbrella 3 6 18; L 5 1 4 4@b; L 11 1 10 4@b; L 17 1 16 4@b; L 21.5 5 20.5 8@b | 骤雨斜着打在木桥上，行人弓着背跑。雨是一根根刻出来的黑线。
+plum-blossoms | Red and White Plum Blossoms | 红白梅图屏风 | Ogata Korin, 18th century | #EBD9A0 #8C2A2A #2A3A4A #5E6A3A #6A4A2A | none | C 12 7 2.6; C 16.8 10.5 2.6; C 15 16 2.6; C 9 16 2.6; C 7.2 10.5 2.6; C 12 12 1.4@g | 金箔铺地，中间一道暗色的流水打着旋，两岸各立一株梅。琳派把自然修剪成图案。
+irises | Irises | 燕子花图屏风 | Ogata Korin, c. 1705 | #EAD9A0 #2F3F9A #3F7A4A #5E4A8C #6A5A2A | none | U gi:fleur-de-lys | 金底上只有群青的花和绿青的叶，反复排开，像一段旋律。没有水，也没有岸。
+utamaro | Bijin-ga of Utamaro | 歌麿美人绘 | Kitagawa Utamaro, 1790s | #F0E6DC #A8506A #2A2628 #6A8C7A #B8862B | none | U fe:mirror | 云母的底色泛着柔光，墨黑的发髻，衣领一线胭脂红。他只画她们低头的一瞬。
+sharaku | Actor Prints of Sharaku | 写乐役者绘 | Toshusai Sharaku, 1794 | #23262A #E0A070 #D9534A #9CB8A0 #D8D4C8 | none | U gi:oni | 黑云母的暗底托出一张夸张的脸。他只活跃了十个月，留下一百四十多幅，然后消失。
+pine-trees | Pine Trees | 松林图屏风 | Hasegawa Tohaku, 16th century | #E8E6DC #3A3F3A #6A6F68 #9A9E94 #5E5A4A | none | U gi:bonsai-tree | 晨雾里的松林，近的浓，远的几乎不见。大片的空白就是雾。
+kano-gold | Kano School Screens | 狩野派金碧障壁画 | Kano Eitoku, 16th century | #E9D49A #2F5F3F #7A4A2A #B4432B #3F5F7A | none | p 2,5 7,7 12,5 17,7 22,5; p 2,19 7,21 12,19 17,21 22,19; L 2 5 2 19; L 7 7 7 21; L 12 5 12 19; L 17 7 17 21; L 22 5 22 19; D M2 10.5c3-1.5 5 1 8 0s5-1.5 12 0v3.5c-7-1.5-9 1-12 0s-5 1-8 0z@a/.45 | 金云横贯整面墙，巨大的桧树从云里伸出来。安土桃山的城主要的就是这种气势。
+aizome | Aizome | 蓝染 | Japanese indigo dyeing | #E9EDF2 #1F3A6A #3F5F9A #6A86B8 #2A2F4A | waves | U ph:drop-half | 蓼蓝发酵出的颜色，染一遍深一分，从瓶覗到褐色共四十八种叫法。越洗越好看。
+raku | Raku Tea Bowl | 乐烧茶碗 | Chojiro, 16th century | #1A1715 #C96A3A #8FA06A #D9CDB8 #A8845A | none | U ph:bowl-steam | 手捏的黑碗，不用轮子，口沿微微起伏。千利休要的是不完美的那一点。

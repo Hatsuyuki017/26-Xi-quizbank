@@ -1,0 +1,11 @@
+# id | Name | 中文名 | source | bg a b c d | texture | icon | 小传
+red-dead-redemption | Red Dead Redemption 2 | 荒野大镖客：救赎 2 | Rockstar Games, 2018 | #F0E0C8 #B8242B #7A4A2A #C98A2B #3A2E28 | none | U ph:cowboy-hat | 1899 年的西部，尘土、皮革和落日的红。一个时代快结束了，有人还想还清最后一笔债。
+ghost-of-tsushima | Ghost of Tsushima | 对马岛之魂 | Sucker Punch Productions, 2020 | #EDEBE4 #B8242B #2A2A2A #8A8C6A #C9982B | hatch | U gi:katana@k; U fe:maple-leaf 13 1 10@a | 芒草的白、红叶的红和墨色的剪影，风指着要去的方向。武士之道与战鬼之间只隔一把刀。
+elden-ring | Elden Ring | 艾尔登法环 | FromSoftware, 2022 | #14120C #E6C25A #B8A070 #8FA08A #D9534A | rays | U gi:oak | 交界地的天空下立着一棵发光的巨树，金色落在灰烬上。倒下多少次，就从赐福旁再站起来多少次。
+breath-of-the-wild | The Legend of Zelda: Breath of the Wild | 塞尔达传说：旷野之息 | Nintendo, 2017 | #E3F0E6 #2F8FA8 #5E9A4A #D98A3A #6A7A5A | none | U gi:hang-glider | 水彩一样的草原和天空，远处的山都能爬上去。沉睡一百年后，从一座台地出发。
+hollow-knight | Hollow Knight | 空洞骑士 | Team Cherry, 2017 | #0E1420 #A9C8E8 #E8EEF2 #6F8FC4 #D9A070 | dots | U gi:lantern | 地下王国的深蓝近乎黑，只有路灯和白色的面具发着冷光。往下，再往下。
+journey | Journey | 风之旅人 | thatgamecompany, 2012 | #F6DDB0 #C2452B #D98A2B #8A5A3A #F0C56A | waves | U fe:scarf | 金色的沙丘，一条红色的围巾，远处山顶有一道光。路上遇见的陌生人不说一句话。
+witcher-3 | The Witcher 3: Wild Hunt | 巫师 3：狂猎 | CD Projekt Red, 2015 | #15181A #C9CED2 #D9483B #7FA06A #C9A25A | none | U gi:crossed-swords | 钢剑对人，银剑对怪物。北方的沼泽、战火和酒馆里的一局昆特牌。
+disco-elysium | Disco Elysium | 极乐迪斯科 | ZA/UM, 2019 | #E6DDCB #2F7A7A #D9682B #8C4A6A #5E5A2F | hatch | U ph:disco-ball | 油画笔触的青绿与橙，一座革命失败后的港口城市。警探宿醉醒来，连自己的名字都忘了。
+hades | Hades | 哈迪斯 | Supergiant Games, 2020 | #1A0E12 #F0483A #E6B84A #5FC08A #C98AD8 | none | U ph:fire | 冥界的暗红里跳着火光，诸神的恩赐各有颜色。逃出去，死掉，再逃一次。
+monument-valley | Monument Valley | 纪念碑谷 | ustwo games, 2014 | #F4E4DC #D9707A #3FA8A0 #E0A85A #7A6FA8 | none | P 12.5,6.5 16.5,8.5 16.5,20.5 12.5,18.5@b; P 20.5,6.5 16.5,8.5 16.5,20.5 20.5,18.5@c; P 16.5,4.5 20.5,6.5 16.5,8.5 12.5,6.5@a; P 8,11 12,13 12,21 8,19@b; P 16,11 12,13 12,21 16,19@c; P 12,9 16,11 12,13 8,11@a; P 3.5,15.5 7.5,17.5 7.5,21.5 3.5,19.5@b; P 11.5,15.5 7.5,17.5 7.5,21.5 11.5,19.5@c; P 7.5,13.5 11.5,15.5 7.5,17.5 3.5,15.5@a | 粉、青绿与杏黄搭成的不可能的建筑，转一下，路就通了。沉默的公主一路归还几何。
