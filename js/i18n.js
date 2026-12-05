@@ -7,7 +7,7 @@
     'app.name': 'Quiz Ledger', 'app.tagline': '题目，逐一过手', 'ui.skip': '跳到正文',
     'nav.home': '题库', 'nav.quiz': '作答', 'nav.wrong': '错题集', 'nav.stats': '统计', 'nav.history': '记录',
     'nav.palette': '配色', 'nav.contribute': '接入题库',
-    'ui.settings': '备份与设置', 'ui.help': '帮助', 'ui.close': '关闭', 'ui.cancel': '取消', 'ui.confirm': '确定',
+    'ui.fonts': '字体', 'font.hint': '为每种文字传统各备一套字体，按语言分别记忆。', 'ui.settings': '备份与设置', 'ui.help': '帮助', 'ui.close': '关闭', 'ui.cancel': '取消', 'ui.confirm': '确定',
     'ui.copy': '复制', 'ui.copied': '已复制', 'ui.copyFail': '复制失败，请手动选择文本', 'ui.all': '全部', 'ui.back': '返回',
     'ui.loading': '正在加载题库…', 'ui.prev': '上一页', 'ui.next': '下一页', 'ui.page': '第 {a} / {b} 页',
     'meter.done': '已做', 'meter.acc': '正确率', 'meter.note': '{n} 道错题待复习',
@@ -47,7 +47,7 @@
     'palette.sub': '{n} 套配色，悬停看小样，点选换上',
     'pal.group': '系列', 'pal.hue': '色系', 'pal.style': '风格', 'pal.paper': '纸色', 'pal.search': '搜索', 'pal.searchPh': '名称、出处或小传里的词',
     'pal.all': '全部', 'pal.count': '{n} / {total} 套', 'pal.reset': '清除筛选', 'pal.empty': '没有符合条件的配色', 'pal.light': '浅色纸', 'pal.dark': '深色纸',
-    'pal.current': '正在使用', 'peek.q': '不可约的有限马氏链有唯一的平稳分布。', 'peek.kind': '判断题', 'peek.t': '正确', 'peek.f': '错误', 'peek.go': '提交',
+    'pal.current': '正在使用', 'peek.q': '党的一切工作，必须以最广大人民的根本利益为最高标准。', 'peek.kind': '判断题', 'peek.t': '正确', 'peek.f': '错误', 'peek.go': '提交',
     'pal.g.ledger': '账簿原色', 'pal.g.rock': '摇滚唱片', 'pal.g.anime': '日本动画', 'pal.g.classical': '西方古典', 'pal.g.renaissance': '文艺复兴', 'pal.g.film': '电影',
     'pal.g.china': '中国古典', 'pal.g.japan': '日本传统', 'pal.g.place': '地域风情', 'pal.g.book': '文学', 'pal.g.game': '游戏', 'pal.g.people': '人物',
     'pal.h.neutral': '黑白灰', 'pal.h.brown': '棕', 'pal.h.red': '红', 'pal.h.orange': '橙', 'pal.h.yellow': '黄', 'pal.h.green': '绿', 'pal.h.cyan': '青', 'pal.h.blue': '蓝',
@@ -62,14 +62,14 @@
     'help.k4': '上一题、下一题', 'help.how': '计分规则', 'help.h1': '判断、单选、多选题提交后立即判分；多选题须与标准答案完全一致。',
     'help.h2': '填空题先自动比对（忽略空格与 $，1/2 与 0.5 视为相同）；比对不上时显示参考答案，由你自己判定。',
     'help.h3': '一道题的错误率高于 30% 就进入错题集。', 'help.h4': '结束作答后才结算本轮正确率，中途离开页面不会丢失进度。',
-    'err.catalog': '题库目录没有加载成功', 'err.catalogHint': '请通过线上地址或本地服务器打开（在项目目录运行 python3 -m http.server），直接双击 index.html 时浏览器不允许读取题库文件。'
+    'err.catalog': '题库目录没有加载成功', 'err.catalogHint': '请确认 banks/bundle.js 存在（运行 python3 tools/bundle.py 生成），或通过本地服务器打开（在项目目录运行 python3 -m http.server）。'
   };
 
   var en = {
     'app.name': 'Quiz Ledger', 'app.tagline': 'questions, kept', 'ui.skip': 'Skip to content',
     'nav.home': 'Banks', 'nav.quiz': 'Practice', 'nav.wrong': 'Mistakes', 'nav.stats': 'Statistics', 'nav.history': 'History',
     'nav.palette': 'Palette', 'nav.contribute': 'Add a bank',
-    'ui.settings': 'Settings', 'ui.help': 'Help', 'ui.close': 'Close', 'ui.cancel': 'Cancel', 'ui.confirm': 'Confirm',
+    'ui.fonts': 'Fonts', 'font.hint': 'A face for each written tradition. Remembered per language, so each keeps its own.', 'ui.settings': 'Settings', 'ui.help': 'Help', 'ui.close': 'Close', 'ui.cancel': 'Cancel', 'ui.confirm': 'Confirm',
     'ui.copy': 'Copy', 'ui.copied': 'Copied', 'ui.copyFail': 'Copy failed; select the text by hand', 'ui.all': 'All', 'ui.back': 'Back',
     'ui.loading': 'Loading banks…', 'ui.prev': 'Previous', 'ui.next': 'Next', 'ui.page': 'Page {a} of {b}',
     'meter.done': 'Done', 'meter.acc': 'Accuracy', 'meter.note': '{n} mistakes to review',
@@ -109,7 +109,7 @@
     'palette.sub': '{n} palettes. Hover for a sample, click to switch',
     'pal.group': 'Collection', 'pal.hue': 'Hue', 'pal.style': 'Style', 'pal.paper': 'Paper', 'pal.search': 'Search', 'pal.searchPh': 'A name, a source, a word in a note',
     'pal.all': 'All', 'pal.count': '{n} of {total}', 'pal.reset': 'Clear filters', 'pal.empty': 'No palette matches these filters', 'pal.light': 'Light paper', 'pal.dark': 'Dark paper',
-    'pal.current': 'In use', 'peek.q': 'An irreducible finite Markov chain has a unique stationary distribution.', 'peek.kind': 'TRUE / FALSE', 'peek.t': 'True', 'peek.f': 'False', 'peek.go': 'SUBMIT',
+    'pal.current': 'In use', 'peek.q': 'All the Party\'s work must take the fundamental interests of the people as its highest standard.', 'peek.kind': 'TRUE / FALSE', 'peek.t': 'True', 'peek.f': 'False', 'peek.go': 'SUBMIT',
     'pal.g.ledger': 'Originals', 'pal.g.rock': 'Rock albums', 'pal.g.anime': 'Anime', 'pal.g.classical': 'Classical antiquity', 'pal.g.renaissance': 'Renaissance', 'pal.g.film': 'Film',
     'pal.g.china': 'Classical China', 'pal.g.japan': 'Traditional Japan', 'pal.g.place': 'Places', 'pal.g.book': 'Literature', 'pal.g.game': 'Games', 'pal.g.people': 'People',
     'pal.h.neutral': 'Neutral', 'pal.h.brown': 'Brown', 'pal.h.red': 'Red', 'pal.h.orange': 'Orange', 'pal.h.yellow': 'Yellow', 'pal.h.green': 'Green', 'pal.h.cyan': 'Cyan', 'pal.h.blue': 'Blue',

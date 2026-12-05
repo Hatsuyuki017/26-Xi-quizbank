@@ -92,6 +92,7 @@
   function shell() {
     doc.documentElement.lang = QL.lang === 'zh' ? 'zh-CN' : 'en';
     $('tagline').textContent = t('app.tagline');
+    $('btnFonts').textContent = t('ui.fonts');
     $('btnSettings').textContent = t('ui.settings');
     $('btnHelp').textContent = t('ui.help');
     $('skip').textContent = t('ui.skip');
@@ -186,6 +187,21 @@
       '<div class="sheet__section"><h4>' + t('set.danger') + '</h4><button type="button" class="btn btn--danger" data-act="clear-all">' + t('set.clear') + '</button></div>');
   }
 
+  /* Typography: the four plans of the interface language, each a card with a
+     specimen in its display face, its name in its body face and a note.
+     Each language remembers its own choice (js/fonts.js). */
+  function fontsSheet() {
+    var cur = QL.fonts.current(QL.lang), spec = QL.fonts.specimen(QL.lang);
+    QL.fonts.preloadAll(QL.lang);
+    openSheet(t('ui.fonts'), '<p class="fplans__hint">' + t('font.hint') + '</p><div class="fplans">' + QL.fonts.plansFor(QL.lang).map(function (p) {
+      var on = p.id === cur.id;
+      return '<button type="button" class="fplan' + (on ? ' is-on' : '') + '" data-act="font" data-arg="' + h(p.id) + '" aria-pressed="' + on + '">' +
+        '<span class="fplan__spec" style="font-family:' + h(p.display) + '">' + h(spec) + '</span>' +
+        '<span class="fplan__name" style="font-family:' + h(p.body) + '">' + h(p.name) + '</span>' +
+        '<span class="fplan__note">' + h(p.note) + '</span></button>';
+    }).join('') + '</div>');
+  }
+
   function helpSheet() {
     var k = function (s) { return '<span class="kbd">' + s + '</span>'; };
     openSheet(t('ui.help'),
@@ -233,7 +249,8 @@
   function importBackup(text) {
     var obj = null;
     try { obj = JSON.parse(text); } catch (e) { obj = null; }
-    if (!obj || obj.app !== 'quiz-ledger') { toast(t('set.badFile'), true); return; }
+    var legacy = obj && !obj.app && obj.stats && Array.isArray(obj.history);   // 旧版 习思想刷题.html 的备份
+    if (!obj || (obj.app !== 'quiz-ledger' && !legacy)) { toast(t('set.badFile'), true); return; }
     ask(t('set.importConfirm')).then(function (yes) {
       if (!yes) return;
       if (!QL.store.importAll(obj)) { toast(t('set.badFile'), true); return; }
@@ -380,7 +397,9 @@
     'pal-filter': function (v, el) { ui.pal[el.getAttribute('data-key')] = v; render(true); },
     'pal-reset': function () { ui.pal = { g: 'all', h: 'all', s: 'all', d: 'all', q: '' }; render(true); },
     'copy': function (id) { copyText($(id).textContent); },
-    'lang': function (k) { QL.lang = k; QL.store.setPref('lang', k); shell(); render(true); settingsSheet(); },
+    'lang': function (k) { QL.lang = k; QL.store.setPref('lang', k); QL.fonts.applyFor(k); shell(); render(true); settingsSheet(); },
+    'open-fonts': fontsSheet,
+    'font': function (id) { QL.fonts.choose(QL.lang, id); fontsSheet(); var on = doc.querySelector('.fplan.is-on'); if (on) on.focus(); },
     'open-settings': settingsSheet,
     'open-help': helpSheet,
     'close-sheet': function () { $('sheet').close(); },
@@ -498,9 +517,9 @@
   }
 
   function init() {
-    var nav = (root.navigator.language || 'zh').toLowerCase();
-    QL.lang = QL.store.pref('lang', nav.indexOf('zh') === 0 ? 'zh' : 'en');
+    QL.lang = QL.store.pref('lang', 'zh');       // 默认中文；英文界面可在备份与设置里切换
     if (!QL.langs[QL.lang]) QL.lang = 'zh';
+    QL.fonts.applyFor(QL.lang);
     applyPalette(QL.store.pref('palette', 'warm'));
     shell();
     wire();

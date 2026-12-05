@@ -7,7 +7,8 @@
 <meta name="description" content="A question-bank practice site for university courses: pick courses, practise with LaTeX-rendered questions, review mistakes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap">
+<!-- The default 宋体 plan; js/fonts.js rewrites this link when another plan is chosen. -->
+<link id="fontPlan" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="stylesheet" href="css/themes.css">
 <link rel="stylesheet" href="css/app.css">
@@ -28,6 +29,8 @@
     <div class="spine__motif" id="spineMotif" aria-hidden="true"></div>
     <div class="spine__meter" id="meter" aria-live="polite"></div>
     <footer class="spine__foot">
+      <button class="linkbtn" id="btnFonts" type="button" data-act="open-fonts">字体</button>
+      <span class="spine__dot">·</span>
       <button class="linkbtn" id="btnSettings" type="button" data-act="open-settings">备份与设置</button>
       <span class="spine__dot">·</span>
       <button class="linkbtn" id="btnHelp" type="button" data-act="open-help">帮助</button>
@@ -86,6 +89,7 @@ if (!window.katex) {
 <script src="js/tex.js"></script>
 <script src="js/md.js"></script>
 <script src="js/store.js"></script>
+<script src="js/fonts.js"></script>
 <script src="banks/bundle.js"></script>
 <script src="js/bank.js"></script>
 <script src="js/quiz.js"></script>

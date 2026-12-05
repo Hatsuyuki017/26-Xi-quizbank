@@ -103,7 +103,7 @@ code, pre { font-family: var(--mono); font-size: .8rem; }
 .spine__motif .ico { position: relative; width: 96px; height: 96px; color: var(--ink); opacity: var(--motif-o, .1); stroke-width: .62; }
 [data-paper="dark"] .spine__motif .ico { opacity: var(--motif-o, .13); }
 @container (max-height: 132px) { .spine__motif .ico { display: none; } }
-.spine__title { font-size: 1.72rem; line-height: .98; letter-spacing: -.02em; font-variation-settings: 'SOFT' 30, 'WONK' 1, 'opsz' 90; }
+.spine__title { font-size: 1.72rem; line-height: .98; letter-spacing: -.02em; font-variation-settings: var(--display-vf, 'SOFT' 30, 'WONK' 1, 'opsz' 90); }
 .spine__sub { margin-top: 8px; font-family: var(--mono); font-size: .625rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-38); }
 .nav { display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
 .nav__item {
@@ -144,7 +144,7 @@ code, pre { font-family: var(--mono); font-size: .8rem; }
   border-bottom: 1px solid var(--rule-firm); background: var(--surface); flex: none; position: relative;
 }
 .topbar > * { position: relative; }
-.topbar__title { font-size: 2rem; line-height: 1; letter-spacing: -.02em; font-variation-settings: 'SOFT' 20, 'opsz' 120; }
+.topbar__title { font-size: 2rem; line-height: 1; letter-spacing: -.02em; font-variation-settings: var(--display-vf, 'SOFT' 20, 'opsz' 120); }
 .topbar__sub { margin-top: 6px; font-family: var(--mono); font-size: .68rem; color: var(--ink-52); letter-spacing: .04em; }
 .topbar__right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
 .view { flex: 1; min-height: 0; overflow: auto; position: relative; }
@@ -475,6 +475,20 @@ html.is-wiping::view-transition-old(root), html.is-wiping::view-transition-new(r
 html.is-wiping::view-transition-old(root) { z-index: 1; }
 html.is-wiping::view-transition-new(root) { z-index: 2; }
 .wipe { position: fixed; inset: 0; z-index: 90; pointer-events: none; transition: opacity .26s ease; }
+
+/* ---------- typography sheet (from Homepage Profile 1) ---------- */
+.fplans__hint { margin-bottom: 12px; font-size: .84rem; font-style: italic; color: var(--ink-52); }
+.fplans { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 9px; }
+.fplan {
+  display: flex; flex-direction: column; gap: 3px; text-align: left; cursor: pointer; min-width: 0; color: var(--ink);
+  padding: 11px 12px 12px; border: 1px solid var(--rule-firm); border-radius: var(--radius);
+  background: var(--surface); transition: border-color .16s, box-shadow .16s, transform .16s;
+}
+.fplan:hover { border-color: var(--ink-52); transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.fplan.is-on { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: var(--surface-2); }
+.fplan__spec { font-size: 1.45rem; line-height: 1.25; letter-spacing: -.01em; min-width: 0; overflow-wrap: anywhere; }
+.fplan__name { font-size: .9rem; font-weight: 600; margin-top: 2px; }
+.fplan__note { font-family: var(--mono); font-size: .62rem; line-height: 1.55; color: var(--ink-38); }
 
 /* ---------- prose (contribute view) ---------- */
 .prose { max-width: 70ch; font-size: .98rem; line-height: 1.75; }
